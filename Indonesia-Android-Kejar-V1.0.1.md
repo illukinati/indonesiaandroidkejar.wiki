@@ -1,0 +1,1 @@
+**- Fix Force close login application**
